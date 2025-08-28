@@ -20,7 +20,6 @@ python -m pip install pandas openpyxl "numpy<2"
 - 运行：在脚本所在目录执行（PowerShell）：
 
 ```powershell
-Set-Location -Path 'D:\Users\s7073\Desktop\睿信书院2024-2025-2综测材料说明(23级)(1)\submission_repo'
 python .\summary_generator.py
 ```
 
